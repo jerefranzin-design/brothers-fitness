@@ -51,3 +51,5 @@ h1,h2{font-family:var(--d);font-weight:400;line-height:1.02;letter-spacing:-.01e
 .wa{position:fixed;right:18px;bottom:18px;z-index:40;width:60px;height:60px;border-radius:50%;background:#1FAF57;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.4);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .25s}.wa:hover{transform:scale(1.08)}.wa svg{width:34px;fill:#fff}.nav.solid~.wa{opacity:1;visibility:visible}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .8s var(--e);transition-delay:var(--dl,0s)}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv,.b1,.b2,.h1x,.h2x{opacity:1;transform:none}.barra li{--tx:0!important}}
+/* versão com a logo moderna */
+.op2 h1,.op2 h2,.op2 .par strong,.op2 .barra b,.op2 .nums b,.op2 .nav__mobile a:not(.btn){font-family:Archivo,"Arial Black",sans-serif;font-weight:900;font-style:normal;letter-spacing:-.03em}.op2 h1{font-size:clamp(38px,4.5vw,64px)}.op2 .nav__logo{width:176px}.op2 .hero__logo{max-width:660px}
